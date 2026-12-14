@@ -85,6 +85,10 @@ People are listed in alphabetical order.
   * Richard Siddall (ongoing work keeping this website up)
   * [[securitease.png;title="SecuritEase",align="center"][http://www.securitease.co.nz/]] Mike Elston;
     testing, funding of GMP, SSL and the 5.9.x stack-shifter
+  * [[signpath.png;title="SignPath",align="center",width="32px"][https://signpath.org/]]
+    Free code signing for the Windows installers is provided by
+    [SignPath.io](https://signpath.io/), with a certificate by the
+    [SignPath Foundation](https://signpath.org/).
   * [[simularity.png;title="Simularity, inc.",align="center",width="125px"][http://simularity.com/]] Simularity, Inc. Sponsored JavaPengines and RubyPengines.
   * Steve Moyle (funding of PlUnit and PlDoc)
   * [[Steve Reeves][http://www.pixelmagic.co.nz/]] (design of the logo)

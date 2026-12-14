@@ -83,6 +83,21 @@ span.checkum-header
 { font-weight: bold;
 }
 
+div.signature
+{ margin-top: 3px;
+  font-size: 90%;
+}
+
+div.signature img.signpath-logo
+{ height: 1.2em;
+  vertical-align: middle;
+  margin-right: 0.5ex;
+}
+
+span.signature-header
+{ font-weight: bold;
+}
+
 div.machine-download
 { margin-top: 5px;
   margin-bottom: 20px;
