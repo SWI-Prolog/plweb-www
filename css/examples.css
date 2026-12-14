@@ -112,3 +112,9 @@ details.review-pis summary {
 details.review-pis .review-more {
   color: #888;
 }
+
+ul.review-notes {
+  margin: 4px 0 0 0;
+  padding-left: 1.2em;
+  color: #a33;
+}
