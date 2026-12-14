@@ -69,3 +69,22 @@
 .ex.ex-current .ex-content { display: block; }
 .ex            .ex-header:before { content: "\25ba"; }
 .ex.ex-current .ex-header:before { content: "\25bc"; }
+
+.ex-header .ex-unapproved {
+  margin-left: 1ex;
+  padding: 0px 4px;
+  font-size: 85%;
+  color: #fff;
+  background-color: #d9822b;
+  border-radius: 3px;
+}
+
+.ex-header .ex-edit {
+  margin-left: 1ex;
+  font-size: 85%;
+}
+
+table.review td {
+  vertical-align: top;
+  padding: 3px 1em 3px 0px;
+}
