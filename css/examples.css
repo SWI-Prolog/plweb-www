@@ -46,6 +46,25 @@
 .ex-flag.called    { background-image: url("../icons/called.png"); }
 .ex-flag.reference { background-image: url("../icons/ref.png"); }
 
+.ex-content pre { overflow-x: auto; }
+
+/* ```wrong blocks: code that shows a mistake to avoid */
+.ex-content pre.code[ext="wrong"] {
+  position: relative;
+  border: 1px solid #d33;
+  background-color: #fdecec;
+  padding-top: 1.4em;
+}
+.ex-content pre.code[ext="wrong"]::before {
+  content: "\2717  wrong";
+  position: absolute;
+  top: 2px;
+  right: 6px;
+  font-size: 80%;
+  font-weight: bold;
+  color: #d33;
+}
+
 .ex-content h1:first-of-type { display: none; }
 .ex-content .keyword-author  { display: none; }
 
@@ -70,21 +89,26 @@
 .ex            .ex-header:before { content: "\25ba"; }
 .ex.ex-current .ex-header:before { content: "\25bc"; }
 
-.ex-header .ex-unapproved {
-  margin-left: 1ex;
-  padding: 0px 4px;
+.ex-header .ex-edit {
+  float: right;
+  margin-left: 1em;
   font-size: 85%;
-  color: #fff;
-  background-color: #d9822b;
-  border-radius: 3px;
 }
 
-.ex-header .ex-edit {
-  margin-left: 1ex;
-  font-size: 85%;
+.ex-header .ex-review {
+  color: #d9822b;
+  font-weight: bold;
 }
 
 table.review td {
   vertical-align: top;
   padding: 3px 1em 3px 0px;
+}
+
+details.review-pis summary {
+  cursor: pointer;
+}
+
+details.review-pis .review-more {
+  color: #888;
 }
