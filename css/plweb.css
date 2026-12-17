@@ -152,6 +152,10 @@ li.ui-menu-item
 { color: blue;
 }
 
+.ui-menu-item a.example
+{ color: #070;
+}
+
 .ui-menu-item a i
 { font-size: 80%;
   color: #888;

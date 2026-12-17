@@ -89,13 +89,13 @@
 .ex            .ex-header:before { content: "\25ba"; }
 .ex.ex-current .ex-header:before { content: "\25bc"; }
 
-.ex-header .ex-edit {
+.ex-header .ex-edit, .ex-nav .ex-edit {
   float: right;
   margin-left: 1em;
   font-size: 85%;
 }
 
-.ex-header .ex-review {
+.ex-header .ex-review, .ex-nav .ex-review {
   color: #d9822b;
   font-weight: bold;
 }
@@ -118,3 +118,21 @@ ul.review-notes {
   padding-left: 1.2em;
   color: #a33;
 }
+
+/* /examples/ and /examples/<file> */
+
+.ex-unapproved {
+  font-size: 75%;
+  color: #fff;
+  background-color: #d9822b;
+  border-radius: 3px;
+  padding: 0px 4px;
+  margin-left: 0.5em;
+  white-space: nowrap;
+}
+p .ex-unapproved { margin-left: 0; }
+
+ul.ex-index li { margin-bottom: 2px; }
+
+.ex-nav { font-size: 85%; }
+.ex-page .ex-about { font-style: italic; }
