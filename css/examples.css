@@ -48,6 +48,12 @@
 
 .ex-content pre { overflow-x: auto; }
 
+/* Calls and references to the predicate of the manual page */
+.ex-content .ex-self {
+  background-color: #fff0a0;
+  border-radius: 2px;
+}
+
 /* ```wrong blocks: code that shows a mistake to avoid */
 .ex-content pre.code[ext="wrong"] {
   position: relative;
