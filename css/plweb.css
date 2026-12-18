@@ -227,3 +227,45 @@ span.openid-url-pattern
 .menu-item {
   text-transform:uppercase;
 }
+
+/* Copy button on code blocks, see js/copy-code.js */
+
+.code-copy-wrap {
+  position: relative;
+}
+.code-copy {
+  position: absolute;
+  top: 4px;
+  padding: 3px;
+  line-height: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #555;
+  cursor: pointer;
+  opacity: 0.4;
+  transition: opacity 0.2s;
+}
+.code-copy svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.code-copy-wrap:hover .code-copy,
+.code-copy:focus {
+  opacity: 1;
+}
+.code-copy:hover {
+  color: #000;
+  border-color: #888;
+}
+.code-copy.copied {
+  color: #070;
+  border-color: #070;
+  opacity: 1;
+}
+@media (hover: none) {
+  .code-copy { opacity: 0.8; }
+}
