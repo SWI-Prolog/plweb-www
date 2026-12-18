@@ -6,6 +6,10 @@
     query, which copies that query without the prompt and without the
     answer.  A query ends at the first line that ends in a full stop,
     as in tools/check_examples.pl of the examples repository.
+
+    The buttons can also be dragged.  A query is dragged as "?- Query.",
+    so a drop target such as the SWI-Prolog console (Epilog) can tell
+    a query from a program.
 */
 
 (function() {
@@ -91,7 +95,7 @@
     });
   }
 
-  function makeButton(wrap, pre, title, text) {
+  function makeButton(wrap, pre, title, text, dragText) {
     var button = document.createElement("button");
 
     button.type = "button";
@@ -110,6 +114,11 @@
           button.classList.remove("copied");
         }, 1500);
       });
+    });
+    button.draggable = true;
+    button.addEventListener("dragstart", function(ev) {
+      ev.dataTransfer.setData("text/plain", dragText);
+      ev.dataTransfer.effectAllowed = "copy";
     });
     wrap.appendChild(button);
 
@@ -140,12 +149,16 @@
     wrap.appendChild(pre);
 
     if ( found.length === 0 ) {
-      makeButton(wrap, pre, "Copy",
-                 text.replace(/^\n/, "").replace(/\s+$/, ""));
+      var code = text.replace(/^\n/, "").replace(/\s+$/, "");
+      makeButton(wrap, pre,
+                 "Copy, or drag to the SWI-Prolog console to load it",
+                 code, code);
     } else {
       found.forEach(function(q) {
         var range = rangeAt(pre, q.offset);
-        var button = makeButton(wrap, pre, "Copy query", q.text);
+        var button = makeButton(wrap, pre,
+                                "Copy query, or drag it to the SWI-Prolog console",
+                                q.text, "?- " + q.text);
 
         if ( range )
           placed.push({ button: button, range: range });
