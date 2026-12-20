@@ -42,9 +42,17 @@
 
 .ex-flag.file      { background-image: url("../icons/star.png"); }
 .ex-flag.titleref  { background-image: url("../icons/star.png"); }
+.ex-flag.about     { background-image: url("../icons/star.png"); }
 .ex-flag.query     { background-image: url("../icons/query.png"); }
 .ex-flag.called    { background-image: url("../icons/called.png"); }
 .ex-flag.reference { background-image: url("../icons/ref.png"); }
+
+/* Examples that merely use the predicate beyond the best few:
+   folded list of links to their page */
+.ex-more { margin: 5px 0 5px 5px; }
+.ex-more summary { cursor: pointer; font-weight: bold; }
+.ex-more ul { list-style: none; padding-left: 0; margin: 3px 0; }
+.ex-more li .ex-flag { top: 3px; margin-right: 5px; }
 
 .ex-content pre { overflow-x: auto; }
 
