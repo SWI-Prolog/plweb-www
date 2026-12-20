@@ -54,31 +54,9 @@
   border-radius: 2px;
 }
 
-/* Prolog code coloured by PlDoc (ex_colour.pl).  Goals link to their
-   definition in the example or to the manual. */
-pre.ex-src a              { color: inherit; text-decoration: none; }
-pre.ex-src a:hover        { text-decoration: underline; }
-pre.ex-src span[class|="head"] { font-weight: bold; }
-pre.ex-src .functor       { font-weight: normal; }
-pre.ex-src .goal-built_in,
-pre.ex-src .goal-imported,
-pre.ex-src .goal-autoload,
-pre.ex-src .goal-global,
-pre.ex-src .goal-library  { color: #0033b3; }
-pre.ex-src .goal-dynamic,
-pre.ex-src .goal-thread_local { color: #a020a0; }
-pre.ex-src .goal-undefined { color: #c00; }
-pre.ex-src .var,
-pre.ex-src .singleton     { color: #8b0000; }
-pre.ex-src .quoted_atom,
-pre.ex-src .string,
-pre.ex-src .codes,
-pre.ex-src .chars,
-pre.ex-src .dcg-string,
-pre.ex-src .dcg-codes,
-pre.ex-src .dcg-chars    { color: #067d17; }
-pre.ex-src .comment       { color: #6a737d; font-style: italic; }
-pre.ex-src .answer        { color: #555; }
+/* Examples are complete programs: flag calls to undefined predicates
+   (code colouring is in pldoc.css) */
+.ex-content pre.prolog-src .goal-undefined { color: #c00; }
 
 /* ```wrong blocks: code that shows a mistake to avoid */
 .ex-content pre.code[ext="wrong"] {
