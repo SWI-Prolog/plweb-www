@@ -20,9 +20,9 @@ ul.tree li
 } ul.tree
 
 li.last
-{ background: #fff url('../icons/ul-lastnode.png') no-repeat;
+{ background: var(--surface) url('../icons/ul-lastnode.png') no-repeat;
 }
 
 ul.tree li:last-child
-{ background: #fff url('../icons/ul-lastnode.png') no-repeat;
+{ background: var(--surface) url('../icons/ul-lastnode.png') no-repeat;
 }

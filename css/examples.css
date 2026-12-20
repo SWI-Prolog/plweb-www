@@ -5,8 +5,8 @@
 }
 
 .ex-list h4 {
-  background-color: #16a1ca;
-  color: #fff;
+  background-color: var(--cyan);
+  color: var(--on-navy);
   padding: 2px 5px 0px 10px;
   margin-bottom: 5px;
   font-size: 18px;
@@ -58,19 +58,19 @@
 
 /* Calls and references to the predicate of the manual page */
 .ex-content .ex-self {
-  background-color: #fff0a0;
+  background-color: var(--highlight-bg);
   border-radius: 2px;
 }
 
 /* Examples are complete programs: flag calls to undefined predicates
    (code colouring is in pldoc.css) */
-.ex-content pre.prolog-src .goal-undefined { color: #c00; }
+.ex-content pre.prolog-src .goal-undefined { color: var(--src-undefined); }
 
 /* ```wrong blocks: code that shows a mistake to avoid */
 .ex-content pre.code[ext="wrong"] {
   position: relative;
-  border: 1px solid #d33;
-  background-color: #fdecec;
+  border: 1px solid var(--wrong-border);
+  background-color: var(--wrong-bg);
   padding-top: 1.4em;
 }
 .ex-content pre.code[ext="wrong"]::before {
@@ -80,7 +80,7 @@
   left: 6px;
   font-size: 80%;
   font-weight: bold;
-  color: #d33;
+  color: var(--wrong-border);
 }
 
 .ex-content h1:first-of-type { display: none; }
@@ -90,7 +90,7 @@
   padding-left: 3em;
   font-size: 100%;
   background-color: transparent;
-  color: #000;
+  color: var(--text);
   font-style: italic;
   font-weight: 600;
 }
@@ -98,7 +98,7 @@
   padding-left: 3em;
   font-size: 100%;
   background-color: transparent;
-  color: #000;
+  color: var(--text);
   font-style: italic;
 }
 
@@ -114,7 +114,7 @@
 }
 
 .ex-header .ex-review, .ex-nav .ex-review {
-  color: #d9822b;
+  color: var(--warning);
   font-weight: bold;
 }
 
@@ -128,21 +128,21 @@ details.review-pis summary {
 }
 
 details.review-pis .review-more {
-  color: #888;
+  color: var(--text-muted);
 }
 
 ul.review-notes {
   margin: 4px 0 0 0;
   padding-left: 1.2em;
-  color: #a33;
+  color: var(--error-soft);
 }
 
 /* /examples/ and /examples/<file> */
 
 .ex-unapproved {
   font-size: 75%;
-  color: #fff;
-  background-color: #d9822b;
+  color: var(--on-navy);
+  background-color: var(--warning);
   border-radius: 3px;
   padding: 0px 4px;
   margin-left: 0.5em;

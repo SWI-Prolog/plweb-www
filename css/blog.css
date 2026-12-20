@@ -1,9 +1,9 @@
 .blog-tag {
   padding: 0px 3px;
-  border: 1px solid #bbb;
+  border: 1px solid var(--border);
 }
 .blog-tag:hover  { text-decoration: underline; }
-.blog-tag.active { background-color: #8fd; }
+.blog-tag.active { background-color: var(--tag-active-bg); }
 
 .blog-year-index {
    margin-top: 2ex;
@@ -17,10 +17,10 @@
 a.blog-index-entry {
   display: block;
   text-decoration: none;
-  color: #000;
+  color: var(--text);
 }
 
-.blog-index-entry.filtered-out { color: #ccc; }
+.blog-index-entry.filtered-out { color: light-dark(#ccc, #555a63); }
 
 .blog-index-date  { margin-right: 2ex; }
 .blog-index-title { font-weight: bold; }
@@ -31,7 +31,7 @@ a.blog-index-entry {
 
 .blog-tag-cnt {
   font-size: 80%;
-  color: #666;
+  color: var(--text-muted);
   margin-left: 3px;
 }
 .blog-tag-cnt:before { content: "("; }

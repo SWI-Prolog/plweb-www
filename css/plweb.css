@@ -11,7 +11,7 @@
 div.sidebar
 { float: left;
   width: 180px;
-  background-color: #F0F0F0;
+  background-color: var(--subtle-bg);
 }
 
 body.wiki div.navhdr
@@ -28,7 +28,7 @@ div.logo
 }
 
 div.menu
-{ background-color: #f0f0f0;
+{ background-color: var(--subtle-bg);
 }
 
 div.menu ul
@@ -41,22 +41,22 @@ table.downloads
   margin-right: auto;
   border-width: 1px;
   border-style: outset;
-  border-color: black;
+  border-color: var(--text);
 }
 
 table.downloads td
 { border-width: 1px;
   border-style: inset;
-  border-color: black;
+  border-color: var(--text);
 }
 
 table.downloads th
 { text-align: center;
-  background-color: yellow;
+  background-color: light-dark(yellow, #5c5412);
   font-weight: bold;
   border-width: 1px;
   border-style: inset;
-  border-color: black;
+  border-color: var(--text);
 }
 
 td.toggle
@@ -113,21 +113,21 @@ div.silent
 }
 
 div.error
-{ color: #ff0000;
+{ color: var(--error);
 }
 
 pre.informational
-{ background-color: #b0ffb0;
+{ background-color: var(--ok-bg);
 }
 
 pre.error
-{ color: #ff0000;
+{ color: var(--error);
 }
 
 /* Auto-complete */
 
 span.acmatch
-{ background-color: #bbf;
+{ background-color: var(--match-bg);
 }
 
 li.ui-menu-item
@@ -149,16 +149,16 @@ li.ui-menu-item
 }
 
 .ui-menu-item a.builtin
-{ color: blue;
+{ color: var(--src-goal);
 }
 
 .ui-menu-item a.example
-{ color: #070;
+{ color: var(--ok);
 }
 
 .ui-menu-item a i
 { font-size: 80%;
-  color: #888;
+  color: var(--text-muted);
   float: right;
 }
 
@@ -186,41 +186,41 @@ div.smallprint
   border-top: 1pt solid;
   text-align: right;
   font-size: 80%;
-  color: #888;
+  color: var(--text-muted);
 }
 
 div.private-profile
 { margin-left: 1.5em;
 }
 
-a.list-other-users:visited { color:#fff; }
+a.list-other-users:visited { color: var(--on-navy); }
 a.list-other-users
 { font-size:60%;
   font-style:italic;
   font-weight:normal;
-  color: #fff;
+  color: var(--on-navy);
 }
 
 div.private-profile th
 { text-align: right;
-  color: #888;
+  color: var(--text-muted);
   font-size: 80%;
 }
 
 span.openid-url-pattern
-{ color: #000;
+{ color: var(--text);
 }
 
 .informational
-{ color: #080;
+{ color: var(--ok);
 }
 
 .warning
-{ color: red;
+{ color: var(--error);
 }
 
 .error
-{ color: red;
+{ color: var(--error);
   font-weight: bold;
 }
 
@@ -238,10 +238,10 @@ span.openid-url-pattern
   top: 4px;
   padding: 3px;
   line-height: 0;
-  border: 1px solid #ccc;
+  border: 1px solid var(--border);
   border-radius: 4px;
-  background-color: #fff;
-  color: #555;
+  background-color: var(--surface);
+  color: light-dark(#555555, #c4c2ba);
   cursor: pointer;
   opacity: 0.4;
   transition: opacity 0.2s;
@@ -258,12 +258,12 @@ span.openid-url-pattern
   opacity: 1;
 }
 .code-copy:hover {
-  color: #000;
-  border-color: #888;
+  color: var(--text);
+  border-color: var(--border-strong);
 }
 .code-copy.copied {
-  color: #070;
-  border-color: #070;
+  color: var(--ok);
+  border-color: var(--ok);
   opacity: 1;
 }
 @media (hover: none) {

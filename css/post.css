@@ -3,18 +3,18 @@ article {
 }
 
 .post-category {
-  background: none repeat scroll 0 0 #999999;
-  color: #FFFFFF;
+  background: none repeat scroll 0 0 light-dark(#999999, #555a63);
+  color: var(--on-navy);
   margin: 0 0.1em;
   padding: 0.3em 1em;
 }
 
 .post-category-news {
-  background: none repeat scroll 0 0 #1F085E;
+  background: none repeat scroll 0 0 light-dark(#1F085E, #3a2a7a);
 }
 
 .content {
-  color: #444444;
+  color: var(--text-soft);
   line-height: 1.8em;
 }
 
@@ -23,7 +23,7 @@ article {
 }
 
 .post-title a {
-  color: #222222;
+  color: var(--title-text);
   font-size: 140%;
   text-decoration: none;
 }
@@ -72,9 +72,9 @@ section {
  */
 
 .read-post {
-  background-color: #FFFFFF;
-  border: 1px solid #0a3d6c;
-  color: black;
+  background-color: var(--surface);
+  border: 1px solid var(--navy-text);
+  color: var(--text);
   font-size: 14px;
   font-weight: plain;
   margin-bottom: 8px;

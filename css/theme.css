@@ -1,0 +1,244 @@
+/*  Colour theme of the SWI-Prolog website
+
+    All colours of the site are defined here as custom properties, each
+    as light-dark(Light, Dark).  The theme follows the browser/OS
+    preference (prefers-color-scheme) unless the user selected one
+    explicitly using the toggle in the page header (see js/theme.js),
+    which sets data-theme="light" or data-theme="dark" on <html>.
+
+    Use these variables rather than literal colours in the other
+    stylesheets.  PlDoc's pldoc.css defines its colours as --pldoc-*
+    variables; these are mapped onto the site palette below.
+*/
+
+:root {
+  color-scheme: light dark;
+
+  /* Backgrounds */
+  --page-bg:        light-dark(#ecebe3, #16181c);
+  --content-bg:     light-dark(#f6f5ee, #1f2227);
+  --surface:        light-dark(#ffffff, #282c33);
+  --subtle-bg:      light-dark(#f0f0f0, #2a2e35);
+  --stripe-bg:      light-dark(#e0e0e0, #2b2f37);
+  --band-bg:        light-dark(#d8d8ce, #252931);
+  --code-bg:        light-dark(#f8f8f8, #191b20);
+  --header-top:     light-dark(#0a3b6b, #0e3360);
+  --header-bottom:  light-dark(#1f5489, #1b4c80);
+  --footer-bg:      light-dark(#666666, #3a3f48);
+  --shadow:         light-dark(rgba(0,0,0,0.2), rgba(0,0,0,0.6));
+
+  /* Text */
+  --text:           light-dark(#000000, #dddbd3);
+  --text-soft:      light-dark(#444444, #c4c2ba);
+  --text-muted:     light-dark(#888888, #8e8d87);
+  --title-text:     light-dark(#333333, #ecebe3);
+  --link:           light-dark(#0000ee, #8ab4f8);
+  --link-visited:   light-dark(#551a8b, #c29ffa);
+
+  /* Lines */
+  --border:         light-dark(#cccccc, #434852);
+  --border-strong:  light-dark(#888888, #6b717c);
+
+  /* Brand: navy blue and orange */
+  --navy:           light-dark(#0c3d6e, #1d4e80);	/* heading bars */
+  --navy-soft:      light-dark(#a3bcd5, #2c4a68);
+  --navy-text:      light-dark(#0a3d6c, #8dbbea);	/* navy as text */
+  --on-navy:        #ffffff;
+  --orange:         light-dark(#ef9439, #b4661c);	/* menubar */
+  --orange-dark:    light-dark(#d57719, #8a4c12);
+  --orange-text:    light-dark(#d47618, #f0a258);
+  --orange-pale:    light-dark(#ffd8b2, #2d241a);	/* dropdown menus */
+  --orange-pale-text: light-dark(#d47618, #f0a258);
+  --cyan:           light-dark(#16a1ca, #136f8c);	/* example headers */
+  --green-bar:      light-dark(#016300, #1d6b1c);
+  --blue-bar:       light-dark(#207ad4, #2a63a0);
+  --peach-bar:      light-dark(#ffbc87, #8f5a2e);
+
+  /* Status */
+  --error:          light-dark(#ff0000, #ff6b6b);
+  --error-soft:     light-dark(#ca0000, #f28b82);
+  --warning:        light-dark(#d9822b, #e9a25a);
+  --ok:             light-dark(#008000, #7ccf7c);
+  --ok-bg:          light-dark(#b0ffb0, #1e3a22);
+  --wrong-border:   light-dark(#dd3333, #e06666);
+  --wrong-bg:       light-dark(#fdecec, #35201f);
+  --danger-bg:      light-dark(#ff9f9c, #57292a);
+  --highlight-bg:   light-dark(#fff0a0, #5c4c12);
+  --note-bg:        light-dark(#fff68f, #3f3b1c);
+  --match-bg:       light-dark(#bbbbff, #3b3f7a);
+  --tag-active-bg:  light-dark(#88ffdd, #1e5a4b);
+  --rating-mask:    light-dark(#ffffff, #1f2227);
+  --ref-bg:         light-dark(#a2ffa1, #24502a);
+
+  /* Prolog source and terms.  The dark colours are those of PceEmacs,
+     as defined by library(theme/dark). */
+  --src-goal:       light-dark(#0033b3, #00ffff);
+  --src-dynamic:    light-dark(#a020a0, #ff00ff);
+  --src-var:        light-dark(#8b0000, #ff4500);
+  --src-string:     light-dark(#067d17, #98fb98);
+  --src-quoted:     light-dark(#000080, #98fb98);
+  --src-comment:    light-dark(#6a737d, #00ff00);
+  --src-answer:     light-dark(#555555, #a9a9a2);
+  --src-constraint: light-dark(#008b8b, #008b8b);
+  --src-undefined:  light-dark(#cc0000, #ffa500);
+  --diff-add:       light-dark(#008000, #7ccf7c);
+  --diff-del:       light-dark(#ff0000, #ff7b72);
+
+  /* PlDoc (pldoc.css) */
+  --pldoc-text:        var(--text);
+  --pldoc-text-soft:   var(--text-soft);
+  --pldoc-muted:       var(--text-muted);
+  --pldoc-bg:          var(--content-bg);
+  --pldoc-surface:     var(--surface);
+  --pldoc-subtle-bg:   var(--subtle-bg);
+  --pldoc-stripe-bg:   var(--stripe-bg);
+  --pldoc-code-bg:     var(--code-bg);
+  --pldoc-border:      var(--border);
+  --pldoc-shadow:      var(--shadow);
+  --pldoc-error:       var(--error);
+  --pldoc-accent:      var(--navy-text);
+  --pldoc-bar:         var(--navy);
+  --pldoc-bar-text:    var(--on-navy);
+  --pldoc-bar-multi:   var(--orange);
+  --pldoc-bar-public:  var(--green-bar);
+  --pldoc-bar-private: var(--blue-bar);
+  --pldoc-bar-undoc:   var(--peach-bar);
+  --pldoc-private-bg:  var(--navy-soft);
+  --pldoc-changes-bg:  var(--note-bg);
+  --pldoc-src-goal:    var(--src-goal);
+  --pldoc-src-dynamic: var(--src-dynamic);
+  --pldoc-src-var:     var(--src-var);
+  --pldoc-src-string:  var(--src-string);
+  --pldoc-src-comment: var(--src-comment);
+  --pldoc-src-answer:  var(--src-answer);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"]  { color-scheme: dark; }
+
+/* Links.  :where() keeps these at zero specificity, so any rule of
+   another stylesheet that colours a link wins. */
+
+:where(a:link)    { color: var(--link); }
+:where(a:visited) { color: var(--link-visited); }
+
+/* Theme toggle in the upper header.  The icon shown follows the
+   data-theme attribute: auto (none), light or dark. */
+
+#theme-container {
+  white-space: nowrap;
+  padding-left: 1ex;
+}
+
+button.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+button.theme-toggle:hover,
+button.theme-toggle:focus-visible {
+  background: rgba(255,255,255,0.15);
+  border-color: rgba(255,255,255,0.8);
+}
+
+button.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+button.theme-toggle svg.theme-auto path.fill { fill: currentColor; }
+
+button.theme-toggle svg              { display: none; }
+:root:not([data-theme]) button.theme-toggle svg.theme-auto,
+:root[data-theme="light"] button.theme-toggle svg.theme-light,
+:root[data-theme="dark"]  button.theme-toggle svg.theme-dark
+{ display: block; }
+
+/* The owl logo has black lettering: give it a light halo in dark mode */
+
+img.owl {
+  filter: drop-shadow(0 0 1px light-dark(transparent, #ecebe3))
+	  drop-shadow(0 0 3px light-dark(transparent, rgba(236,235,227,0.6)));
+}
+
+/* jRating (pack ratings) shows coloured bars through the transparent
+   stars of a white image.  Use that image as a mask instead, so the
+   area around the stars gets the background colour of the theme.
+   jRating sets the image using an inline style. */
+
+.jStar {
+  background: var(--rating-mask) !important;
+  -webkit-mask: url("../js/jquery/icons/stars.png") repeat-x;
+  mask: url("../js/jquery/icons/stars.png") repeat-x;
+}
+.jStar[style*="small.png"] {
+  -webkit-mask-image: url("../js/jquery/icons/small.png");
+  mask-image: url("../js/jquery/icons/small.png");
+}
+
+/* jQuery UI widgets, notably the completion menu of the search box.
+   The light colours are those of jquery-ui.min.css, which is loaded
+   later, hence the :root prefix. */
+
+:root .ui-widget-content {
+  background: light-dark(#ffffff, #282c33);
+  color: light-dark(#333333, #dddbd3);
+  border-color: light-dark(#dddddd, #434852);
+}
+:root .ui-widget-content a { color: light-dark(#333333, #dddbd3); }
+
+/* Tag-it (tags below documentation pages).  The light colours are those
+   of js/tagit/css/tagit.ui-zendesk.css, which is loaded later, hence
+   the :root prefix. */
+
+:root ul.tagit {
+  border-color: light-dark(#c6c6c6, #434852);
+}
+:root ul.tagit li.tagit-choice {
+  background-color: light-dark(#dee7f8, #22395a);
+  border-color: light-dark(#cad8f3, #34507a);
+}
+:root ul.tagit li.tagit-choice:hover,
+:root ul.tagit li.tagit-choice.remove {
+  background-color: light-dark(#bbcef1, #2c4a75);
+  border-color: light-dark(#6d95e0, #6d95e0);
+}
+:root ul.tagit li.tagit-choice .tagit-label:not(a) {
+  color: light-dark(#555555, #dddbd3);
+}
+:root ul.tagit li.tagit-choice .tagit-close .text-icon {
+  color: light-dark(#777777, #a9a9a2);
+}
+:root ul.tagit li.tagit-choice a.tagLabel:hover,
+:root ul.tagit li.tagit-choice a.tagit-close .text-icon:hover {
+  color: light-dark(#222222, #ffffff);
+}
+:root ul.tagit input[type="text"] {
+  color: light-dark(#333333, #dddbd3);
+}
+:root .tagit-autocomplete.ui-widget-content {
+  border-color: light-dark(#aaaaaa, #434852);
+  background: light-dark(#ffffff, #282c33);
+  color: light-dark(#222222, #dddbd3);
+}
+:root .tagit-autocomplete .ui-state-hover,
+:root .tagit-autocomplete .ui-state-focus {
+  border-color: light-dark(#999999, #6b717c);
+  background: light-dark(#dadada, #3a3f48);
+  color: light-dark(#212121, #ffffff);
+}

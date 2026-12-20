@@ -13,8 +13,8 @@
 }
 
 #tags {
-  background-color: #fff;
-  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  background-color: var(--surface);
+  box-shadow: 0 0 5px var(--shadow);
   margin-top: 3px;
 }
 
@@ -59,7 +59,7 @@
  */
 
 #tags-label {
-  color: #0a3d6c;
+  color: var(--navy-text);
   font-family: Source Sans Pro, sans;
   font-size: 18px;
   margin-left: -50px;
@@ -75,7 +75,7 @@
  */
 
 #tags-notes {
-  color: #0a3d6c;
+  color: var(--navy-text);
   font-family: Source Sans Pro, sans;
   font-size: 14px;
   font-weight: plain;

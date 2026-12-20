@@ -11,12 +11,12 @@ table.block
 }
 
 table.block tr.even th
-{ background-color: #e0e0e0;
+{ background-color: var(--stripe-bg);
 }
 
 table.block tr.skip th
-{ color:white;
-  background-color: blue;
+{ color: var(--on-navy);
+  background-color: var(--blue-bar);
   text-align: center;
   padding-top: 1cm;
   padding-bottom: 1cm;
@@ -29,7 +29,7 @@ table.block td, table.block th
 }
 
 tr.even td
-{ background-color: #e0e0e0;
+{ background-color: var(--stripe-bg);
 }
 
 td.int
@@ -42,7 +42,7 @@ td.empty, td.int_c
 }
 
 tr.even td.buttons
-{ background-color: #fff;
+{ background-color: var(--surface);
 }
 
 table.block td.total
@@ -52,7 +52,7 @@ table.block td.total
 
 table.block th, tr.header th
 { background:  url("../icons/th.png") left top;
-  border: 1px solid #444;
+  border: 1px solid var(--border-strong);
 }
 
 table.block th.total
@@ -60,22 +60,22 @@ table.block th.total
   padding-right: 7px;
   border-width: 0 1px 0 1px;
   border-style: solid;
-  color:black;
+  color: var(--text);
   background: transparent;
 }
 
 table.block a.resort
-{ color: #000;
+{ color: var(--text);
   text-decoration: none;
 }
 
 table.block a.resort:hover
-{ color: #00f;
+{ color: var(--link);
   text-decoration: underline;
 }
 
 table.block a.sorted
-{ color: #000;
+{ color: var(--text);
   text-decoration: underline;
 }
 

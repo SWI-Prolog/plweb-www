@@ -4,7 +4,7 @@
 div.messages, div.textbox
 { border-width: 1px;
   border-style: dotted;
-  border-color: #A0A0A0;
+  border-color: var(--border-strong);
   padding: 5px;
   margin-top: 2ex;
   margin-left: 5%;
@@ -16,14 +16,14 @@ div.messages pre
 }
 
 .msg_informational
-{ color: #007f00;
+{ color: var(--ok);
 }
 
 .msg_warning
-{ color: #ca0000;
+{ color: var(--error-soft);
 }
 
 .msg_error
-{ color: #ca0000;
+{ color: var(--error-soft);
   font-weight: bold;
 }

@@ -12,12 +12,12 @@ table.git_shortlog td
 table.git_shortlog td.subject a
 { font-weight: bold;
   text-decoration: none;
-  color: #000;
+  color: var(--text);
 }
 
 table.git_shortlog td.subject a:hover
 { text-decoration: underline;
-  color: blue;
+  color: var(--link);
 }
 
 table.git_shortlog td.committer_name
@@ -30,14 +30,14 @@ table.git_shortlog span.ref_names
 }
 
 table.git_shortlog span.ref_name
-{ background-color: #a2ffa1;
-  border-color: #a2ffa1;
+{ background-color: var(--ref-bg);
+  border-color: var(--ref-bg);
   border: 1px outset;
   padding: 0px 2px;
 }
 
 table.git_shortlog tr.even td
-{ background-color: #e0e0e0;
+{ background-color: var(--stripe-bg);
 }
 
 /* Commit data */
@@ -63,7 +63,7 @@ pre.commitdiff
 }
 
 pre.commitdiff span.add
-{ color: green;
+{ color: var(--diff-add);
 }
 
 pre.commitdiff span.diff,span.a,span.b,span.file
@@ -71,7 +71,7 @@ pre.commitdiff span.diff,span.a,span.b,span.file
 }
 
 pre.commitdiff span.del
-{ color: red;
+{ color: var(--diff-del);
 }
 
 div.diffstyle

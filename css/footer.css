@@ -7,16 +7,16 @@
  */
 
 .footer {
-  background-color: #d8d8ce;
+  background-color: var(--band-bg);
   clear: both;
-  color: #0a3d6c;
+  color: var(--navy-text);
   font-size: 14px;
   font-weight: plain;
 }
 .footer a:active,
 .footer a:focus,
 .footer a:hover {
-  color: #888888;
+  color: var(--text-muted);
   text-decoration: underline;
 }
 
@@ -33,13 +33,13 @@
   padding-top: 10px;
 }
 #community-content a {
-  color: #0a3d6c;
+  color: var(--navy-text);
   text-decoration: none;
 }
 #community-content a:active,
 #community-content a:focus,
 #community-content a:hover {
-  color: black;
+  color: var(--text);
   text-decoration: underline;
 }
 
@@ -55,7 +55,7 @@
  *  unless it is hovered over (or active).
  */
 #footer {
-  background: none repeat scroll 0 0 #666666;
+  background: none repeat scroll 0 0 var(--footer-bg);
   color: white;
   font-weight: bold;
   padding-bottom: 10px;

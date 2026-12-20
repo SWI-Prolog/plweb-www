@@ -4,7 +4,8 @@
 body {
     margin: 0px;
     width: 100%;
-    background-color: #ecebe3;
+    background-color: var(--page-bg);
+    color: var(--text);
     font-family:  Source Sans Pro, sans;
 }
 
@@ -21,8 +22,9 @@ pre {
     margin-left: auto;
     margin-right: auto;
     width: 100%;
-    background-image: url("/icons/bluegrad.png");
-    background-repeat: repeat-x;
+    background-color: var(--header-bottom);
+    background-image: linear-gradient(var(--header-top), var(--header-bottom) 48px);
+    background-repeat: no-repeat;
     color:  #FFF;
     border: 5px;
 }
@@ -63,7 +65,7 @@ pre {
 }
 
 #dyknow a span.colored
-{ color: #f0f;
+{ color: light-dark(#f0f, #ff80ff);
 }
 
 #search-container {
@@ -117,7 +119,7 @@ pre {
      font-family: Source Sans Pro, sans;
      font-size: 40px;
      font-weight: 700;
-     color:  #333333;
+     color:  var(--title-text);
      width: 99%;
 }
 
@@ -149,7 +151,7 @@ span.tagline {
 }
 
 .breadcrumb a {
-    color:   #d47618;
+    color:   var(--orange-text);
 }
 
 .breadcrumb {
@@ -163,8 +165,8 @@ span.tagline {
 }
 
 .menubar {
-    border: 2px solid #d57719;
-    background: #ef9439;
+    border: 2px solid var(--orange-dark);
+    background: var(--orange);
     border-radius: 3px;
 }
 
@@ -181,7 +183,7 @@ ul.menubar-container > li {
     display: inline-block;
     color: #FFF;
     padding: 0px 18px;
-    border-left: 2px solid #d57719;
+    border-left: 2px solid var(--orange-dark);
     font-size: 14pt;
     font-weight: 700;
 }
@@ -205,11 +207,11 @@ ul.menubar-container > li > a:visited {
     text-decoration: none;
 }
 ul.menubar-container > li > a:hover {
-    color: #d9d8cf;
+    color: light-dark(#d9d8cf, #f6e2cc);
     text-decoration: underline;
 }
 ul.menubar-container > li > a:active {
-    color: #d57719;
+    color: var(--orange-dark);
     text-decoration: none;
 }
 
@@ -233,8 +235,8 @@ ul.menubar-container > li > ul.activemenu {
 
 /* any dropdown box */
 ul.menubar-container > li ul {
-    background-color: #ffd8b2;
-    border: 1px solid #d47618;
+    background-color: var(--orange-pale);
+    border: 1px solid var(--orange-text);
     padding: 0;
 }
 
@@ -246,18 +248,18 @@ ul.menubar-container > li ul li {
 
 .mouseovermenuitem {
     color: #FFF !important;
-    background-color: #d57719 !important;
+    background-color: var(--orange-dark) !important;
     min-width: 199px !important;
 }
 
 .mouseovermenuitem > a {
     color: #FFF !important;
-    background-color: #d57719 !important;
+    background-color: var(--orange-dark) !important;
     min-width: 199px !important;
 }
 .mouseovermenuitem .arrow {
     color: #FFF !important;
-    background-color: #d57719;
+    background-color: var(--orange-dark);
 }
 .arrow, .ext-link {
     float: right;
@@ -271,7 +273,7 @@ ul.menubar-container > li ul li {
 }
 
 .menubar-container > li * {
-    color: #d47618;
+    color: var(--orange-pale-text);
     font-size: 14pt;
     font-weight: 400;
     text-decoration: none;
@@ -288,12 +290,12 @@ ul.menubar-container > li ul li {
     display: none;
 }
 .menubar-container > li > ul > li *{
-    background-color: #ffd8b2;
-    color: #d47618;
+    background-color: var(--orange-pale);
+    color: var(--orange-pale-text);
 }
 
 .menubar-container a:active {
-    color: #d9d8cf !important;
+    color: light-dark(#d9d8cf, #f6e2cc) !important;
 }
 
 .mouseovermenuitem > ul {
@@ -308,7 +310,7 @@ ul.menubar-container > li ul li {
 
 .contents
 { margin: 20px 0px 45px 0px;
-  background-color: #f6f5ee;
+  background-color: var(--content-bg);
   padding: 20px 27px;
 }
 
@@ -348,7 +350,7 @@ ul.menubar-container > li ul li {
 
 #blurb div {
     margin: 45px 0px;
-    background-color: #FFF;
+    background-color: var(--surface);
     padding: 25px 27px;
     font-size: 20pt;
     font-style: italic;
@@ -367,12 +369,12 @@ ul.menubar-container > li ul li {
     font-size: 18pt;
     padding: 0px;
     vertical-align: middle;
-    color: #0a3d6c;
+    color: var(--navy-text);
 }
 
 #cta-container a
 { text-decoration: none;
-  color: #0a3d6c;
+  color: var(--navy-text);
 }
 
 #cta-container a:hover
@@ -397,7 +399,7 @@ ul.menubar-container > li ul li {
 #enhanced-search-container {
     clear: both;
     width: 100%;
-    background-color:  #d9d8cf;
+    background-color:  var(--band-bg);
     height: 87px;
     line-height: 87px;
 }
@@ -435,7 +437,7 @@ text-align: center;
 }
 
 .user-annotations {
-    background-color: #d8d8ce;
+    background-color: var(--band-bg);
     clear: both;
 }
 
@@ -457,10 +459,10 @@ div.edit-anotations
 	margin-right: 58px;
 	margin-top: 3px;
 	margin-bottom: 8px;
-	border: 1px solid #0a3d6c;
+	border: 1px solid var(--navy-text);
 	min-height: 60px;
 	font-size: 14px;
-	color: #000;
+	color: var(--text);
 	font-weight: plain;
 }
 
@@ -469,31 +471,31 @@ div.edit-anotations
 	font-family: Source Sans Pro, sans;
 	font-size: 14px;
 	font-weight: bold;
-	color: #0a3d6c;
+	color: var(--navy-text);
 }
 
 .annotation .commenter a:link {
 	text-decoration: none;
 	font-weight: inherit;
-	color: #0a3d6c;
+	color: var(--navy-text);
 }
 
 .annotation .commenter a:unvisited {
 	text-decoration: none;
 	font-weight: inherit;
-	color: #0a3d6c;
+	color: var(--navy-text);
 }
 
 .annotation .commenter a:hover {
 	text-decoration: underline;
 	font-weight: inherit;
-	color: #0a3d6c;
+	color: var(--navy-text);
 }
 
 .annotation .commenter a:active {
 	text-decoration: underline;
 	font-weight: inherit;
-	color: #0a3d6c;
+	color: var(--navy-text);
 }
 
 .annotation span.editlink  {
@@ -503,25 +505,25 @@ div.edit-anotations
 
 .annotation span.editlink  a:link {
 	text-decoration: none;
-	color: #0a3d6c;
+	color: var(--navy-text);
 	font-weight: normal;
 }
 
 .annotation span.editlink  a:visited {
 	text-decoration: none;
-	color: #0a3d6c;
+	color: var(--navy-text);
 	font-weight: normal;
 }
 
 .annotation span.editlink  a:hover {
 	text-decoration: underline;
-	color: #0a3d6c;
+	color: var(--navy-text);
 	font-weight: normal;
 }
 
 .annotation span.editlink  a:active {
 	text-decoration: underline;
-	color: #0a3d6c;
+	color: var(--navy-text);
 	font-weight: bold;
 }
 
