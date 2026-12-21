@@ -13,6 +13,13 @@ pre {
     font-family: 'Roboto Mono', monospace;
 }
 
+/* Width of the page content: 960px, or 90% of the window if that is
+   wider. */
+
+:root {
+    --page-width: max(960px, 90vw);
+}
+
 #outer-container {
     margin-left: auto;
     margin-right: auto;
@@ -34,7 +41,7 @@ pre {
 }
 
 #upper-header-contents {
-    width: 960px;
+    width: var(--page-width);
     margin-left: auto;
     margin-right: auto;
     padding: 0px 0px;
@@ -77,10 +84,59 @@ pre {
     height: 19px;
 }
 
+/* The search box of the upper header, with the submit button as a
+   magnifier icon inside the right end of the input field. */
+
+#upper-header #search-form {
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+}
+
+#upper-header #for {
+    box-sizing: border-box;
+    width: 240px;
+    height: 26px;
+    padding: 2px 28px 2px 6px;
+    border: 1px solid var(--border-strong);
+    border-radius: 13px;
+}
+
+#upper-header button.search-button {
+    position: absolute;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+#upper-header button.search-button:hover,
+#upper-header button.search-button:focus-visible {
+    color: var(--text);
+}
+
+#upper-header button.search-button svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+}
+
 #tag-line-area {
     margin-left: auto;
     margin-right: auto;
-    width: 960px;
+    width: var(--page-width);
     valign-text: center;
 }
 
@@ -94,7 +150,7 @@ pre {
 
 #header-line-area {
     margin: 2ex auto;
-    width: 900px;
+    width: calc(var(--page-width) - 60px);
 }
 
 #header-line-area td {
@@ -128,7 +184,7 @@ div.file-buttons {
     top: -20px;
     margin-bottom: -20px;
     text-align: right;
-    width: 960px;
+    width: var(--page-width);
     margin-left: auto;
     margin-right: auto;
 }
@@ -161,7 +217,7 @@ span.tagline {
 .fixed-width {
     margin-left: auto;
     margin-right: auto;
-    width: 960px;
+    width: var(--page-width);
 }
 
 .menubar {
@@ -305,7 +361,7 @@ ul.menubar-container > li ul li {
 .inner-contents
 { margin-left: auto;
   margin-right: auto;
-  width: 960px;
+  width: var(--page-width);
 }
 
 .contents
@@ -318,7 +374,7 @@ ul.menubar-container > li ul li {
 { display:block;
   margin-left: auto;
   margin-right: auto;
-  width: 960px;
+  width: var(--page-width);
   height: 1000px;
   box-sizing: border-box;
 }
@@ -331,21 +387,37 @@ ul.menubar-container > li ul li {
   background-color: inherit;
 }
 
+/* Width of the navigation tree: a percentage of the content area,
+   but at least 16em.  The navigation tree and content are siblings,
+   so the percentages in both rules resolve against the same width. */
+
+.contents.pldoc
+{ --navtree-width: max(16em, 22%);
+}
+
 .contents.pldoc div.navcontent
-{ margin-left: 17em;
+{ margin-left: calc(var(--navtree-width) + 1em);
   margin-right: 0px;
 }
 
 .contents.pldoc div.navtree
 { margin-left: 0px;
-  width: 16em;
+  width: var(--navtree-width);
+}
+
+/* Fill the column, but keep PlDoc's inline-block, such that the
+   window grows to the width of its content when hovered. */
+
+.contents.pldoc div.navwindow
+{ min-width: 100%;
+  box-sizing: border-box;
 }
 
 
 #blurb {
     margin-left: auto;
     margin-right: auto;
-    width: 960px;
+    width: var(--page-width);
 }
 
 #blurb div {
@@ -359,7 +431,7 @@ ul.menubar-container > li ul li {
 #cta-container {
     margin-left: auto;
     margin-right: auto;
-    width: 960px;
+    width: var(--page-width);
     margin-bottom: 20px;
 }
 
@@ -385,7 +457,7 @@ ul.menubar-container > li ul li {
 { margin-left: auto;
   margin-right: auto;
   text-align: center;
-  width: 960px;
+  width: var(--page-width);
   margin-bottom: 20px;
 }
 
